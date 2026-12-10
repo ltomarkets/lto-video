@@ -1,11 +1,11 @@
 {
- "project": "itomarkets-brand-film",
+ "project": "ltomarkets-brand-film",
  "fps": 30,
  "canvas": [
   1920,
   1080
  ],
- "grade_base": "ito: deep contrast, warm-neutral highlights, cool shadows, subtle grain",
+ "grade_base": "lto: deep contrast, warm-neutral highlights, cool shadows, subtle grain",
  "pool": [
   {
    "id": "h_euler",
@@ -164,8 +164,8 @@
    "note": "Market network"
   },
   {
-   "id": "p_ito",
-   "src": "/Users/affoon/Downloads/itovault/ito_vid.mp4",
+   "id": "p_lto",
+   "src": "/Users/affoon/Downloads/ltovault/lto_vid.mp4",
    "in": 0.0,
    "out": 8.0,
    "speed": 1.0,
@@ -176,7 +176,7 @@
    "grade": [
     "crush_black"
    ],
-   "note": "ito brand video"
+   "note": "lto brand video"
   },
   {
    "id": "f_founder1",
@@ -404,8 +404,8 @@
    "note": "free stock behind_ticker"
   },
   {
-   "id": "r_ito_intro",
-   "src": "/Users/affoon/Downloads/allrawfootageunsorted/ito_markets_intro.mp4",
+   "id": "r_lto_intro",
+   "src": "/Users/affoon/Downloads/allrawfootageunsorted/lto_markets_intro.mp4",
    "in": 0.0,
    "out": 5.0,
    "speed": 1.0,
@@ -416,7 +416,7 @@
    "grade": [
     "crush_black"
    ],
-   "note": "raw footage ito_intro"
+   "note": "raw footage lto_intro"
   },
   {
    "id": "r_pov1",

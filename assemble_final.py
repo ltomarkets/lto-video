@@ -8,7 +8,7 @@ BUILD = os.path.dirname(os.path.abspath(__file__))
 VIDEO = os.path.join(BUILD, "out", "rough_cut.mp4")
 VOICE = os.path.join(BUILD, "assets", "gen", "voiceover.mp3")
 MUSIC = os.path.join(BUILD, "assets", "gen", "music_bed.mp3")
-OUT = os.path.join(BUILD, "out", "ito_brand_film_v1.mp4")
+OUT = os.path.join(BUILD, "out", "lto_brand_film_v1.mp4")
 
 
 def main():

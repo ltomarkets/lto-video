@@ -9,7 +9,7 @@ BUILD = os.path.dirname(os.path.abspath(__file__))
 FOLDERS = [
     "/Users/affoon/Downloads/allrawfootageunsorted",
     "/Users/affoon/Downloads/clipsfortaste",
-    "/Users/affoon/Downloads/itovault",
+    "/Users/affoon/Downloads/ltovault",
     "/Users/affoon/Downloads/rawtalkingclips",
 ]
 
@@ -19,12 +19,12 @@ FAMILY_HINTS = {
     "dji": "drone",
     "ScreenRecording": "screen",
     "Screen Recording": "screen",
-    "ito": "product",
+    "lto": "product",
     "IMG_": "clip",
 }
 
 SECTION_HINTS = {
-    "ito": "product",
+    "lto": "product",
     "intro": "open",
     "talking": "solution",
     "founder": "solution",
@@ -94,10 +94,10 @@ def main():
             seen.add(p)
 
     edl = {
-        "project": "itomarkets-brand-film",
+        "project": "ltomarkets-brand-film",
         "fps": 30,
         "canvas": [1920, 1080],
-        "grade_base": "ito: deep contrast, warm-neutral highlights, cool shadows, subtle grain",
+        "grade_base": "lto: deep contrast, warm-neutral highlights, cool shadows, subtle grain",
         "pool": pool
     }
     out_path = os.path.join(BUILD, "edl.json")

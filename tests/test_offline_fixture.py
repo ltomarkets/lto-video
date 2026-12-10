@@ -53,7 +53,7 @@ class ProvenanceDocTests(unittest.TestCase):
     def test_provenance_md_documents_lineage_and_exclusions(self):
         text = PROVENANCE_MD.read_text()
         self.assertIn("ef06a606d3b528fbd939b05fadc25bf6674073a1e05a01e3aa6b9c9416fd6284", text)
-        self.assertIn("/Users/affoon/Movies/Ito/tasteforge-flow-20260818", text)
+        self.assertIn("/Users/affoon/Movies/Lto/tasteforge-flow-20260818", text)
         self.assertIn("cse_01Tmgz8ezNwk64Zx7MUgsiUy", text)
         self.assertIn("look.cube", text)  # documented exclusion
         self.assertIn("fixtures/flashethereal", text)

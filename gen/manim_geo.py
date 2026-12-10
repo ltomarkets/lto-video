@@ -1,4 +1,4 @@
-"""ItoMarkets brand-film math animation.
+"""LtoMarkets brand-film math animation.
 
 Elegant white-on-black sacred geometry + market-basket metaphor.
 Scenes:

@@ -7,7 +7,7 @@ what was deliberately left out of Git.
 
 ## Canonical recovered source (read-only)
 
-`/Users/affoon/Movies/Ito/tasteforge-flow-20260818`
+`/Users/affoon/Movies/Lto/tasteforge-flow-20260818`
 
 - Same-filesystem relocation of a cross-device copy; per-file path, byte
   count, and SHA-256 manifests matched at copy time (copy verification

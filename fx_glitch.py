@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-fx_glitch.py — subtle FX for the ItoMarkets brand film.
+fx_glitch.py — subtle FX for the LtoMarkets brand film.
 Reused from Shenzhen MV but tuned down: light feedback, slow drift, clean pixelsort.
 NOT the heavy angelcore datamosh. This is for tasteful transitions and texture.
 

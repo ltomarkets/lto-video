@@ -1,4 +1,4 @@
-# ItoMarkets Brand Film — Sourced Research Assets
+# LtoMarkets Brand Film — Sourced Research Assets
 
 ## Historical images (public domain / CC)
 

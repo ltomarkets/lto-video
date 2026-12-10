@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-export_capcut.py — export the assembled ItoMarkets timeline as a native CapCut draft.
-Reads concat.txt and writes "ito_brand_film" into the CapCut drafts folder.
+export_capcut.py — export the assembled LtoMarkets timeline as a native CapCut draft.
+Reads concat.txt and writes "lto_brand_film" into the CapCut drafts folder.
 """
 import os, subprocess, sys
 
 BUILD = os.path.dirname(os.path.abspath(__file__))
 DRAFTS = os.path.expanduser("~/Movies/CapCut/User Data/Projects/com.lveditor.draft")
-NAME = "ito_brand_film"
+NAME = "lto_brand_film"
 
 def dur_of(path):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",

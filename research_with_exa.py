@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-research_with_exa.py — deep asset research for the ItoMarkets brand film using EXA.
+research_with_exa.py — deep asset research for the LtoMarkets brand film using EXA.
 Searches for free/public domain footage, images, and sources for each beat.
 """
 import json, os, urllib.request, urllib.parse

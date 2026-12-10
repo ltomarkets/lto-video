@@ -1,5 +1,5 @@
 #!/bin/bash
-# Contact-sheet generator for ItoMarkets brand film.
+# Contact-sheet generator for LtoMarkets brand film.
 # Robust: probes duration, -nostdin so ffmpeg never eats the caller's stdin.
 cd "$(dirname "$0")" || exit 1
 OUT="sheets"

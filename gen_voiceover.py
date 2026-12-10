@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-gen_voiceover.py — generate ElevenLabs voiceover for the ItoMarkets brand film.
+gen_voiceover.py — generate ElevenLabs voiceover for the LtoMarkets brand film.
 """
 import json, os, urllib.request
 

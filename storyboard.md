@@ -1,4 +1,4 @@
-# ItoMarkets Brand Film — Storyboard
+# LtoMarkets Brand Film — Storyboard
 
 Format: 1920×1080, 30fps, ~90s.
 Style: institutional, historical, high-finance. Classy, not consumer.
@@ -13,11 +13,11 @@ Style: institutional, historical, high-finance. Classy, not consumer.
 | 4 | 0:26–0:34 | Montage of mathematicians: Al-Khwarizmi (manuscript), Euler (portrait), Riemann (notes), Itō (blackboard). | "Al-Khwarizmi" "Euler" "Riemann" "Itō" | Math lineage |
 | 5 | 0:34–0:46 | Jim Simons in a quant room. Modern trading screens. Particle network. | "Jim Simons" | "...modern quant rooms" |
 | 6 | 0:46–0:58 | Fragmented prediction market UIs (Polymarket, Kalshi, etc.) — glitch/tiling effect. | none | Problem statement |
-| 7 | 0:58–1:08 | ItoMarkets interface / basket composition animation. Clean typography. | "ItoMarkets" | Solution statement |
+| 7 | 0:58–1:08 | LtoMarkets interface / basket composition animation. Clean typography. | "LtoMarkets" | Solution statement |
 | 8 | 1:08–1:18 | Founders clip (Affaan + Alejandro) — tasteful, quick. City skyline / Wall Street. | none | "...hedge, measure, deploy" |
 | 9 | 1:18–1:28 | Abstract order flow / market-routing animation. Block trade numbers. | "Block trades" | Product detail |
 | 10 | 1:28–1:38 | Atlas holding a sphere of market nodes. Marble/gold. | none | "Tokenize the baskets" |
-| 11 | 1:38–1:52 | Return to black. Typographic end card: white text on black. | "ItoMarkets" / "ETF layer for prediction markets" | Close |
+| 11 | 1:38–1:52 | Return to black. Typographic end card: white text on black. | "LtoMarkets" / "ETF layer for prediction markets" | Close |
 
 ---
 
@@ -41,10 +41,10 @@ Style: institutional, historical, high-finance. Classy, not consumer.
 - [ ] fal.ai / music: background music bed (subtle, orchestral/electronic)
 
 ### Local footage
-- [ ] ItoMarket interface / screen recordings
+- [ ] LtoMarket interface / screen recordings
 - [ ] Founders talking clips (from `rawtalkingclips/`)
 - [ ] Wall Street / NYC B-roll (from `allrawfootageunsorted/`)
-- [ ] `itovault/ito_vid.mp4` — existing brand footage
+- [ ] `ltovault/lto_vid.mp4` — existing brand footage
 
 ### Effects
 - [ ] Subtle drift transitions between history/math beats

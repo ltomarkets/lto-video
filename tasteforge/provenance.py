@@ -16,7 +16,7 @@ from __future__ import annotations
 
 from typing import Any
 
-CANONICAL_SOURCE_PATH = "/Users/affoon/Movies/Ito/tasteforge-flow-20260818"
+CANONICAL_SOURCE_PATH = "/Users/affoon/Movies/Lto/tasteforge-flow-20260818"
 COPY_VERIFICATION_SHA256 = (
     "dbb3fcd05dc08ab06739b26e5f313fbe14303d93d9d7b7938b7aa5981306e888"
 )

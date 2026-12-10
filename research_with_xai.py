@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-research_with_xai.py — use xAI Grok deep reasoning to find niche sources for the ItoMarkets film.
+research_with_xai.py — use xAI Grok deep reasoning to find niche sources for the LtoMarkets film.
 """
 import json, os, urllib.request
 
@@ -44,7 +44,7 @@ def main():
     prompts = [
         "Find the best free/public-domain archival footage sources for the 1990 Toronto Stock Exchange launch of the first ETF (TIPs). Include specific archive collections, NFB clips, CBC archives, Internet Archive items, and any YouTube channels with archival footage. Give direct URLs where possible.",
         "Find free stock footage sources for an institutional finance brand film: Wall Street, New York Stock Exchange, trading floors, skyscrapers, marble/gold luxury backgrounds. Focus on CC0, public domain, or attribution-only sites. Give direct download links or search URLs.",
-        "Find niche social media, forum, and creator sources for prediction market content and ETF imagery. Include Twitter/X accounts, Reddit communities, Discord servers, YouTube channels, and niche blogs that discuss prediction markets or ItoMarkets-adjacent themes. Give handles and URLs.",
+        "Find niche social media, forum, and creator sources for prediction market content and ETF imagery. Include Twitter/X accounts, Reddit communities, Discord servers, YouTube channels, and niche blogs that discuss prediction markets or LtoMarkets-adjacent themes. Give handles and URLs.",
         "Find free/public domain images and footage of historical mathematicians: Al-Khwarizmi, Euler, Riemann, Ito Kiyoshi, Jim Simons. Include museums, university archives, and specific Wikimedia Commons file URLs. Also suggest any free short video clips of Jim Simons interviews or lectures.",
     ]
 

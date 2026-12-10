@@ -1,4 +1,4 @@
-# ItoMarkets Brand Film — Voiceover Script
+# LtoMarkets Brand Film — Voiceover Script
 
 Length target: ~90 seconds.
 Pace: measured, institutional, not salesy.
@@ -28,7 +28,7 @@ Voice: ElevenLabs professional narrator, male, mid-40s, low register.
 > A fund with a directional view has no clean way to trade it.
 
 **[0:58–1:18] Solution**
-> ItoMarkets builds the ETF layer for prediction markets.
+> LtoMarkets builds the ETF layer for prediction markets.
 > Thematic baskets. Market-neutral custom structures. Unified order books.
 > So institutions can hedge, measure, and deploy strategy the way they already do everywhere else.
 
@@ -48,5 +48,5 @@ Voice: ElevenLabs professional narrator, male, mid-40s, low register.
 
 - No words like "revolutionary," "cutting-edge," "unlock the power."
 - No direct consumer CTA.
-- End card: "ItoMarkets. ETF layer for prediction markets."
+- End card: "LtoMarkets. ETF layer for prediction markets."
 - Optional: silence for 1.5s before end card.

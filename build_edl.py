@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build_edl.py — generate a curated edl.json for the ItoMarkets brand film.
+build_edl.py — generate a curated edl.json for the LtoMarkets brand film.
 Pulls from local footage and generated assets.
 """
 import json, os, subprocess
@@ -60,11 +60,11 @@ def main():
         if os.path.exists(os.path.join(BUILD, src)):
             pool.append(clip(id, src, 0.0, dur(os.path.join(BUILD, src)), sec, fam, rating, fam, grade, note))
 
-    # ItoMarkets existing brand video
-    ito_vid = "/Users/affoon/Downloads/itovault/ito_vid.mp4"
-    if os.path.exists(ito_vid):
-        d = dur(ito_vid)
-        pool.append(clip("p_ito", ito_vid, 0.0, min(d, 8.0), "solution", "product", 4, "product", ["crush_black"], "ito brand video"))
+    # LtoMarkets existing brand video
+    lto_vid = "/Users/affoon/Downloads/ltovault/lto_vid.mp4"
+    if os.path.exists(lto_vid):
+        d = dur(lto_vid)
+        pool.append(clip("p_lto", lto_vid, 0.0, min(d, 8.0), "solution", "product", 4, "product", ["crush_black"], "lto brand video"))
 
     # Talking clips
     talking = [
@@ -108,7 +108,7 @@ def main():
 
     # Raw footage selects — small subset of the best/unknown
     raw = [
-        ("/Users/affoon/Downloads/allrawfootageunsorted/ito_markets_intro.mp4", "ito_intro", "open"),
+        ("/Users/affoon/Downloads/allrawfootageunsorted/lto_markets_intro.mp4", "lto_intro", "open"),
         ("/Users/affoon/Downloads/allrawfootageunsorted/video-75_singular_display.mov", "pov1", "open"),
         ("/Users/affoon/Downloads/allrawfootageunsorted/video-235_singular_display.mov", "pov2", "open"),
         ("/Users/affoon/Downloads/allrawfootageunsorted/dji_export_20260604_094245_1780580565393_compose_0.mov", "drone1", "close"),
@@ -123,10 +123,10 @@ def main():
             pool.append(clip(f"r_{label}", path, 0.0, min(d, 5.0), sec, "clip", 3, "broll", ["crush_black"], f"raw footage {label}"))
 
     edl = {
-        "project": "itomarkets-brand-film",
+        "project": "ltomarkets-brand-film",
         "fps": 30,
         "canvas": [1920, 1080],
-        "grade_base": "ito: deep contrast, warm-neutral highlights, cool shadows, subtle grain",
+        "grade_base": "lto: deep contrast, warm-neutral highlights, cool shadows, subtle grain",
         "pool": pool
     }
     with open(os.path.join(BUILD, "edl.json"), "w") as fh:

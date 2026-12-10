@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build_ito.py — narrative assembler for the ItoMarkets institutional brand film.
+build_lto.py — narrative assembler for the LtoMarkets institutional brand film.
 1920x1080, 30fps, zero-repeat scheduler.
 Reads edl.json, renders each select with motion + grade, concatenates to out/rough_cut.mp4.
 """

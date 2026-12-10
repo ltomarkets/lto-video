@@ -1,4 +1,4 @@
-# ItoMarkets Brand Film — Asset Plan
+# LtoMarkets Brand Film — Asset Plan
 
 ## Status key
 
@@ -10,7 +10,7 @@
 
 - [~] `allrawfootageunsorted/` — 120 files, needs contact sheets and rating
 - [~] `rawtalkingclips/` — 3 files (founder talking-head selects)
-- [~] `itovault/ito_vid.mp4` — existing brand footage
+- [~] `ltovault/lto_vid.mp4` — existing brand footage
 - [~] `clipsfortaste/` — reference / taste clips
 
 ## Historical / archival (web research)
